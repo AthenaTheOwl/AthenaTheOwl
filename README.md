@@ -133,7 +133,7 @@ faithfulness, abstention, regression evals, and a monthly EDGAR refresh
 path. the repository includes the [baseline evaluation report](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/blob/main/reports/baseline_eval_report.html).
 
 **[No. 12 - chip-supply-chain-map](https://github.com/AthenaTheOwl/chip-supply-chain-map)** - *the chip supply chain as a dependency graph.*
-89 nodes, 210 edges, 115 sources. [try the map](https://chip-supply-chain-map.vercel.app/)
+89 nodes, 210 edges, 117 sources. the substrate edges put KF’s 2027 ramp beside Ono’s 2028 ramp. [try the map](https://chip-supply-chain-map.vercel.app/)
 to see where an export restriction or a packaging shortage travels next.
 the eleven shock scenarios can be combined.
 
