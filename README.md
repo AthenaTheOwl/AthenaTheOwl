@@ -42,14 +42,14 @@ the cross-repo charter is
 
 newest first. the essays live on [the site](https://athena-site-six.vercel.app/essays/).
 
-- [The best fit was fed the answer](https://athena-site-six.vercel.app/essays/the-best-fit-was-fed-the-answer/) — the MIT thesis on Bitcoin, re-read: the honest fit was the worse one.
-- [The drawer has a test suite](https://athena-site-six.vercel.app/essays/the-drawer-has-a-test-suite/) — old practice problems, opened and run.
-- [Four years and six weeks](https://athena-site-six.vercel.app/essays/four-years-and-six-weeks/) — an exit record with the fields the form does not have.
-- [Compaction is a decision, not a threshold](https://athena-site-six.vercel.app/essays/compaction-is-a-decision/)
-- [pass^k, not pass@1](https://athena-site-six.vercel.app/essays/pass-k-not-pass-at-1/)
+- [Who stops the clock?](https://athena-site-six.vercel.app/essays/who-stops-the-clock/) — a training script stopped its timer at 10.6 seconds. then it saved the weights.
+- [Two places to put a megawatt](https://athena-site-six.vercel.app/essays/two-places-to-put-a-megawatt/) — two grid applications, one proposed data center, and who pays if the planner counts both.
+- [The ruler fails its own gate](https://athena-site-six.vercel.app/essays/the-ruler-fails-its-own-gate/) — how much agreement is left between a model judge and a human once you subtract chance?
+- [A second vendor is not a second supply chain](https://athena-site-six.vercel.app/essays/a-second-vendor-is-not-a-second-supply-chain/) — walk upstream from two accelerator vendors. twenty-six suppliers appear on both lists.
 
-current build: [ai-field-brief](https://ai-field-brief.vercel.app/), a weekly
-field brief on AI where every claim traces to a primary source.
+the latest issue of my weekly [AI Field Brief](https://ai-field-brief.vercel.app/) is
+[Eight hours, two compute bills](https://ai-field-brief.vercel.app/briefs/2026-W49).
+METR gave each developer eight active hours. the two groups' median token bills were $665 and $113.
 
 current tools to inspect: [agent-key-inventory](https://github.com/AthenaTheOwl/agent-key-inventory)
 maps the authority a session inherits; [eval-forge](https://github.com/AthenaTheOwl/eval-forge)
@@ -67,8 +67,9 @@ for eval/replay tooling, then
 [No. 18 - ai-field-brief](https://github.com/AthenaTheOwl/ai-field-brief)
 for the weekly AI systems brief.
 
-Four live demos are available: ai-field-brief, procurement-negotiation-lab
-and chip-supply-chain-map on vercel, and supplier-risk-rag-agent on streamlit.
+Open the [weekly brief](https://ai-field-brief.vercel.app/), try a
+[procurement negotiation](https://procurement-negotiation-lab.vercel.app/), or
+[trace a chip supplier](https://chip-supply-chain-map.vercel.app/) in the browser.
 
 Active repos run the Cognitive Delivery Control Plane: shared schemas,
 shared gates, and AGENTS.md onboarding contracts.
@@ -92,8 +93,9 @@ eval-pack runner and CI gate for LLM systems. recall, citation-faithfulness,
 abstention, refusal in. a typed report and a non-zero exit on regression out.
 
 **[No. 23 - agent-notary-layer](https://github.com/AthenaTheOwl/agent-notary-layer)** - *receipts for agent-to-agent actions.*
-ed25519 hash-chained receipts in, a replayable dispute trail out, payload
-never exposed.
+the sender signs the action hash, both parties' identities and the previous
+receipt's ID. an auditor can check who signed that record without seeing
+the purchase order.
 
 **[No. 22 - grid-silicon](https://github.com/AthenaTheOwl/grid-silicon)** - *how real is that datacenter?*
 scores announced large-load projects 0-100. announced-vs-energized MW gap plus
@@ -114,9 +116,9 @@ transport, tool-scope, and prompt-injection risk, then writes JSON and
 markdown policy reports.
 
 **[No. 18 - ai-field-brief](https://github.com/AthenaTheOwl/ai-field-brief)** - *weekly AI digest with concrete moves.*
-deployed brief site with evaluator-graded sources, dream-promoted
-playbook items, and a control-plane scaffold across briefs/, specs/,
-decisions/. [live demo](https://ai-field-brief.vercel.app/).
+a week of systems briefs, checked against the original papers, releases and
+measurements. each issue names a decision and what would change it.
+[read the briefs](https://ai-field-brief.vercel.app/).
 
 **[No. 17 - procurement-negotiation-lab](https://github.com/AthenaTheOwl/procurement-negotiation-lab)** - *mechanism design, made interactive.*
 a workbench for AI-mediated procurement coordination under private
@@ -128,13 +130,12 @@ and run-evidence records.
 **[No. 13 - supplier-risk-rag-agent](https://github.com/AthenaTheOwl/supplier-risk-rag-agent)** - *RAG with receipts.*
 SEC filing excerpts in, cited answers out. retrieval, citation
 faithfulness, abstention, regression evals, and a monthly EDGAR refresh
-path.
-[live demo](https://supplier-risk-rag-agent.streamlit.app/).
+path. the repository includes the [baseline evaluation report](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/blob/main/reports/baseline_eval_report.html).
 
 **[No. 12 - chip-supply-chain-map](https://github.com/AthenaTheOwl/chip-supply-chain-map)** - *the chip supply chain as a dependency graph.*
-foundries, OSATs, equipment, substrates, EDA, hyperscalers, AI
-accelerator platforms, chokepoints, disruption scenarios, and sourced
-investor-sensitivity notes.
+89 nodes, 210 edges, 115 sources. [try the map](https://chip-supply-chain-map.vercel.app/)
+to see where an export restriction or a packaging shortage travels next.
+the eleven shock scenarios can be combined.
 
 **[No. 11 - athena-site](https://github.com/AthenaTheOwl/athena-site)** - *the front door.*
 personal site, essays, portfolio doors, lens paths, and the
@@ -147,10 +148,6 @@ boundaries and a build plan that reuses the live portfolio blocks.
 
 **[No. 02 - LLM-evaluation-framework](https://github.com/AthenaTheOwl/LLM-evaluation-framework)** - *quality is more than one score.*
 deterministic rules + persona evals + judge models, wired into CI.
-
-**[No. 01 - dispatch-optimizer](https://github.com/AthenaTheOwl/dispatch-optimizer)** - *greedy vs. clever, with constraints that bite.*
-temperature, equipment, time windows, multi-stop. manual against
-algorithmic.
 
 ## // starforge cluster - published serial + in-progress game adaptation
 
