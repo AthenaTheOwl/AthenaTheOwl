@@ -42,40 +42,27 @@ the cross-repo charter is
 
 newest first. the essays live on [the site](https://athena-site-six.vercel.app/essays/).
 
+- [The eighth module](https://athena-site-six.vercel.app/essays/the-eighth-module/) — seven fuel-cell modules shipped. the factory booked a loss. would you build an eighth?
 - [Who stops the clock?](https://athena-site-six.vercel.app/essays/who-stops-the-clock/) — a training script stopped its timer at 10.6 seconds. then it saved the weights.
 - [Two places to put a megawatt](https://athena-site-six.vercel.app/essays/two-places-to-put-a-megawatt/) — two grid applications, one proposed data center, and who pays if the planner counts both.
 - [The ruler fails its own gate](https://athena-site-six.vercel.app/essays/the-ruler-fails-its-own-gate/) — how much agreement is left between a model judge and a human once you subtract chance?
 - [A second vendor is not a second supply chain](https://athena-site-six.vercel.app/essays/a-second-vendor-is-not-a-second-supply-chain/) — walk upstream from two accelerator vendors. twenty-six suppliers appear on both lists.
 
-the latest issue of my weekly [AI Field Brief](https://ai-field-brief.vercel.app/) is
-[Eight hours, two compute bills](https://ai-field-brief.vercel.app/briefs/2026-W49).
-METR gave each developer eight active hours. the two groups' median token bills were $665 and $113.
-
-current tools to inspect: [agent-key-inventory](https://github.com/AthenaTheOwl/agent-key-inventory)
-maps the authority a session inherits; [eval-forge](https://github.com/AthenaTheOwl/eval-forge)
-checks regressions without letting dropped cases disappear; [source-decay-ledger](https://github.com/AthenaTheOwl/source-decay-ledger)
-scores each source by how often it yields published brief items, as of an
-explicit cutoff. the useful question across them:
-which version, which inputs, and what would make this result stop applying?
+the latest [AI Field Brief](https://ai-field-brief.vercel.app/briefs/2026-W51) gives the single agent a second draft.
+four of seven hand-designed teams beat the agent they started with. give somebody
+time to tune the single agent too, and all four wins disappear.
+[here are the sixteen rows](https://github.com/AthenaTheOwl/ai-field-brief/blob/main/briefs/2026-W51/evidence/table-2.csv),
+including the one with a missing score.
 
 ## // start here
 
-Start with [No. 17 - procurement-negotiation-lab](https://github.com/AthenaTheOwl/procurement-negotiation-lab)
-for mechanism design under private information, then
-[No. 20 - trace-to-eval-harness](https://github.com/AthenaTheOwl/trace-to-eval-harness)
-for eval/replay tooling, then
-[No. 18 - ai-field-brief](https://github.com/AthenaTheOwl/ai-field-brief)
-for the weekly AI systems brief.
+- **five wrong answers and five position flips.** how many pairs do you have to read? [seven](https://github.com/AthenaTheOwl/judge-kappa#which-five).
+- **one more warehouse.** pass 17% of a port’s import growth through to thirty fictional customers. two sites will do. [try 18%](https://github.com/AthenaTheOwl/Robust-Facility-Location#how-much-room-did-two-warehouses-leave).
+- **one more meeting.** a [printable card game](https://github.com/AthenaTheOwl/promotion-vs-pip/blob/main/docs/first-game.pdf) for three to five people who suspect their last promotion was a clerical error.
 
-Open the [weekly brief](https://ai-field-brief.vercel.app/), try a
-[procurement negotiation](https://procurement-negotiation-lab.vercel.app/), or
-[trace a chip supplier](https://chip-supply-chain-map.vercel.app/) in the browser.
-
-Active repos run the Cognitive Delivery Control Plane: shared schemas,
-shared gates, and AGENTS.md onboarding contracts.
-
-`decisions/` ledgers record the why. `dreams/` surfaces weekly
-retrospectives. `event-log/` is the durable history across cycles.
+[negotiate a contract](https://procurement-negotiation-lab.vercel.app/),
+[trace a supplier](https://chip-supply-chain-map.vercel.app/) or
+[search the rest of the projects](https://athena-site-six.vercel.app/labs/).
 
 ## // active
 
@@ -89,8 +76,8 @@ chance-corrected agreement with human labels, test-retest, and position-swap
 flips. saved verdicts in, one exit code out.
 
 **[No. 24 - eval-forge](https://github.com/AthenaTheOwl/eval-forge)** - *evals as gates, not dashboards.*
-eval-pack runner and CI gate for LLM systems. recall, citation-faithfulness,
-abstention, refusal in. a typed report and a non-zero exit on regression out.
+change the event that makes a refund eligible. if the judge still gives the
+same answer, the pair fails. [try both responses](https://github.com/AthenaTheOwl/eval-forge/blob/main/examples/refund_pair_pack.yaml).
 
 **[No. 23 - agent-notary-layer](https://github.com/AthenaTheOwl/agent-notary-layer)** - *receipts for agent-to-agent actions.*
 the sender signs the action hash, both parties' identities and the previous
@@ -98,12 +85,11 @@ receipt's ID. an auditor can check who signed that record without seeing
 the purchase order.
 
 **[No. 22 - grid-silicon](https://github.com/AthenaTheOwl/grid-silicon)** - *how real is that datacenter?*
-scores announced large-load projects 0-100. announced-vs-energized MW gap plus
-sourced queue, permit, and satellite signals.
+approved capacity held steady between ERCOT’s October and November snapshots.
+the sum of individual peaks fell 282 MW. pick any two months and see what moved.
 
 **[No. 21 - sports-prediction-os](https://github.com/AthenaTheOwl/sports-prediction-os)** - *soccer beyond who-will-win.*
-understat + statsbomb + socceraction; possession value and next-event modeling
-on a weekly eval loop.
+Ipswich put a larger share of its shots on target and lost 4–0. [read the match](https://github.com/AthenaTheOwl/sports-prediction-os/blob/main/src/sports_os/reports/2026-12-20-brighton-ipswich.md) or change the denominator in the shot lab.
 
 **[No. 20 - trace-to-eval-harness](https://github.com/AthenaTheOwl/trace-to-eval-harness)** - *failed traces become eval cases.* <!-- voice_lint:allow banned-harness -->
 python CLI that ingests failed AI traces, creates human-reviewed eval
@@ -133,7 +119,7 @@ faithfulness, abstention, regression evals, and a monthly EDGAR refresh
 path. the repository includes the [baseline evaluation report](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/blob/main/reports/baseline_eval_report.html).
 
 **[No. 12 - chip-supply-chain-map](https://github.com/AthenaTheOwl/chip-supply-chain-map)** - *the chip supply chain as a dependency graph.*
-89 nodes, 210 edges, 117 sources. the substrate edges put KF’s 2027 ramp beside Ono’s 2028 ramp. [try the map](https://chip-supply-chain-map.vercel.app/)
+89 nodes, 211 edges, 119 sources. follow the Micron–Apple agreement to the expected start of production. [try the map](https://chip-supply-chain-map.vercel.app/)
 to see where an export restriction or a packaging shortage travels next.
 the eleven shock scenarios can be combined.
 
@@ -147,9 +133,13 @@ PRD for an AI supply-chain exception copilot with explicit trust
 boundaries and a build plan that reuses the live portfolio blocks.
 
 **[No. 02 - LLM-evaluation-framework](https://github.com/AthenaTheOwl/LLM-evaluation-framework)** - *quality is more than one score.*
-deterministic rules + persona evals + judge models, wired into CI.
+three passes and a crash. change the denominator, watch the check fail, then download the evaluation.
 
 ## // starforge cluster - published serial + in-progress game adaptation
+
+[play the offline ChoiceScript edition](https://github.com/AthenaTheOwl/starforge-choicescript-demo#try-it)
+or [open the Twine route map](https://github.com/AthenaTheOwl/starforge-twine-demo#try-it).
+both start at the same unpleasant piece of paperwork.
 
 curated Act 1-safe public exhibits from Starforge, a published creative
 serial on [Royal Road](https://www.royalroad.com/fiction/149065/starforge-canticles)
@@ -195,7 +185,7 @@ nominal, robust, ellipsoidal, adaptive. side-by-side, with stress tests.
 the same toolkit, pointed at a fab.
 
 **[No. 04 - world-food-program-robust-simulator](https://github.com/AthenaTheOwl/world-food-program-robust-simulator)** - *humanitarian logistics, under uncertainty.*
-77,000 people in syria. nominal LP, robust SOCP, monte carlo, two-stage adaptive contracts. streamlit + cvxpy.
+on the Syria teaching network, how many days of higher diesel prices pay for a change of plan? set the switching cost and see.
 
 **[No. 03 - MIT-SDM-Thesis-on-System-Dynamics-Modeling-of-Bitcoin](https://github.com/AthenaTheOwl/MIT-SDM-Thesis-on-System-Dynamics-Modeling-of-Bitcoin)** - *a thesis. system dynamics. bitcoin.*
 all model files, replicable. essay: [The best fit was fed the answer](https://athena-site-six.vercel.app/essays/the-best-fit-was-fed-the-answer/).
@@ -207,7 +197,7 @@ all model files, replicable. essay: [The best fit was fed the answer](https://at
 **[No. 08 - MIT-AI-Fall20](https://github.com/AthenaTheOwl/MIT-AI-Fall20)** - *coursework, kept for posterity.*
 
 **[No. 07 - News-Bias-Multi-Agent-Pipeline](https://github.com/AthenaTheOwl/News-Bias-Multi-Agent-Pipeline)** - *agents reading agents reading the news.*
-pull, summarize, detect bias, critique the detector, summarize again. early experiment, kept in the drawer.
+read PJM’s warning beside two accounts of it. remove one source at a time and check the verdict.
 
 No. 08 and No. 09 were opened and run in september 2026: [The drawer has a test suite](https://athena-site-six.vercel.app/essays/the-drawer-has-a-test-suite/).
 
