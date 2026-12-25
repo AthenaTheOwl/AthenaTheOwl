@@ -48,11 +48,11 @@ newest first. the essays live on [the site](https://athena-site-six.vercel.app/e
 - [The ruler fails its own gate](https://athena-site-six.vercel.app/essays/the-ruler-fails-its-own-gate/): how much agreement is left between a model judge and a human once you subtract chance?
 - [A second vendor is not a second supply chain](https://athena-site-six.vercel.app/essays/a-second-vendor-is-not-a-second-supply-chain/): walk upstream from two accelerator vendors. twenty-six suppliers appear on both lists.
 
-the latest [AI Field Brief](https://ai-field-brief.vercel.app/briefs/2026-W51) gives the single agent a second draft.
-four of seven hand-designed teams beat the agent they started with. give somebody
-time to tune the single agent too, and all four wins disappear.
-[here are the sixteen rows](https://github.com/AthenaTheOwl/ai-field-brief/blob/main/briefs/2026-W51/evidence/table-2.csv),
-including the one with a missing score.
+the latest [AI Field Brief](https://ai-field-brief.vercel.app/briefs/2026-W52) counts what a review queue never showed anyone.
+two researchers planted attacks in Anthropic's agent monitoring 861 times. 2% reached
+a human reviewer. none was flagged. they knew the weak points in advance, and
+[METR's report](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) gives the other limits.
+plant a few in your own queue and see who notices.
 
 ## // start here
 
@@ -89,7 +89,7 @@ approved capacity held steady between ERCOT’s October and November snapshots.
 the sum of individual peaks fell 282 MW. pick any two months and see what moved.
 
 **[No. 21, sports-prediction-os](https://github.com/AthenaTheOwl/sports-prediction-os)**: *soccer beyond who-will-win.*
-Ipswich put a larger share of its shots on target and lost 4–0. [read the match](https://github.com/AthenaTheOwl/sports-prediction-os/blob/main/src/sports_os/reports/2026-12-20-brighton-ipswich.md) or change the denominator in the shot lab.
+Chelsea took 19 shots to Aston Villa's eight and lost 2–0. eight of the 19 came from the 88th minute on. [read the match](https://github.com/AthenaTheOwl/sports-prediction-os/blob/main/src/sports_os/reports/2026-12-21-chelsea-aston-villa.md) or change the denominator in the shot lab.
 
 **[No. 20, trace-to-eval-harness](https://github.com/AthenaTheOwl/trace-to-eval-harness)**: *failed traces become eval cases.* <!-- voice_lint:allow banned-harness -->
 python CLI that ingests failed AI traces, creates human-reviewed eval
@@ -119,7 +119,7 @@ faithfulness, abstention, regression evals, and a monthly EDGAR refresh
 path. the repository includes the [baseline evaluation report](https://github.com/AthenaTheOwl/supplier-risk-rag-agent/blob/main/reports/baseline_eval_report.html).
 
 **[No. 12, chip-supply-chain-map](https://github.com/AthenaTheOwl/chip-supply-chain-map)**: *the chip supply chain as a dependency graph.*
-89 nodes, 211 edges, 119 sources. follow the Micron–Apple agreement to the expected start of production. [try the map](https://chip-supply-chain-map.vercel.app/)
+89 nodes, 211 edges, 120 sources. follow the Micron–Apple agreement to the expected start of production. [try the map](https://chip-supply-chain-map.vercel.app/)
 to see where an export restriction or a packaging shortage travels next.
 the eleven shock scenarios can be combined.
 
@@ -197,7 +197,7 @@ all model files, replicable. essay: [The best fit was fed the answer](https://at
 **[No. 08, MIT-AI-Fall20](https://github.com/AthenaTheOwl/MIT-AI-Fall20)**: *coursework, kept for posterity.*
 
 **[No. 07, News-Bias-Multi-Agent-Pipeline](https://github.com/AthenaTheOwl/News-Bias-Multi-Agent-Pipeline)**: *agents reading agents reading the news.*
-read PJM’s warning beside two accounts of it. remove one source at a time and check the verdict.
+one power auction came up short. PJM, its market monitor and a coal trade group each say why. open all three and check who brought evidence.
 
 No. 08 and No. 09 were opened and run in september 2026: [The drawer has a test suite](https://athena-site-six.vercel.app/essays/the-drawer-has-a-test-suite/).
 
